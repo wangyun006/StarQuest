@@ -1,0 +1,33 @@
+node_modules/
+dist/
+release/
+build/
+coverage/
+.local/
+profiles/
+**/User Data/
+**/Local State
+*.sqlite*
+*.db*
+*.ics
+*.log
+*.zip
+*.exe
+.env*
+*.pem
+*.key
+*.pfx
+*.har
+*.json
+!package.json
+!package-lock.json
+!bupt.json
+!tsconfig.json
+!source.example.json
+*-local.cjs
+*.local.*
+THIRD_PARTY_NOTICES.md
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

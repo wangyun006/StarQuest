@@ -1,0 +1,10 @@
+{
+  "id": "campus",
+  "kind": "html",
+  "url": "https://example.org/tasks",
+  "row": "[data-task]",
+  "title": ".title",
+  "due": "time",
+  "link": "a",
+  "courseField": ".course"
+}
